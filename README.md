@@ -13,9 +13,11 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=XlKBiSxkqqI">
-    <img src="https://img.youtube.com/vi/XlKBiSxkqqI/maxresdefault.jpg" width="100%" alt="Watch the Dropies video" />
+    <img src="./assets/Dropies-Promo-preview.gif" width="100%" alt="Dropies promo video preview — click to watch on YouTube" />
   </a>
 </p>
+
+<p align="center"><a href="./assets/Dropies-Promo.mp4">Download the MP4</a></p>
 
 <p align="center">
   <img src="./assets/thumbnail.png" width="100%" alt="Dropies workspace with AI agents and custom Drops" />
