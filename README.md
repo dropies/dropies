@@ -7,6 +7,8 @@
 <p align="center">Your workspace for building software with AI agents.</p>
 
 <p align="center">
+  <a href="https://dropies.app"><strong>Visit the website</strong></a> ·
+  <a href="https://dropies.app/docs/"><strong>Documentation</strong></a> ·
   <a href="https://github.com/dropies/dropies/releases/latest"><strong>Download the latest release</strong></a> ·
   <a href="https://github.com/dropies/dropies/releases">All releases</a>
 </p>
@@ -23,7 +25,7 @@
   <img src="./assets/thumbnail.png" width="100%" alt="Dropies workspace with AI agents and custom Drops" />
 </p>
 
-Dropies brings coding agents into one workspace. Organize work into conversations, connect projects, and review changes from desktop, web, or mobile.
+Dropies brings the coding agents you already use into one workspace. Keep each project, conversation, agent identity, and code review connected as work moves from the first task to the final change. Explore the [Dropies website](https://dropies.app) for the product overview and the [user documentation](https://dropies.app/docs/) for setup and workflows.
 
 ## Download
 
@@ -33,14 +35,23 @@ This repository distributes Dropies releases and their supporting assets. It doe
 
 ## What you can do
 
-- **Work with your agents.** Connect supported providers such as Codex, Claude Code, OpenCode, Kiro, Pi, and other ACP agents.
-- **Keep work organized.** Separate tasks into conversations and use Git worktrees to work on independent branches.
-- **Coordinate tasks.** Delegate work between agents and follow their progress in one place.
-- **Review and ship changes.** Inspect diffs, use Git tools, and prepare commits and pull requests.
-- **Connect across devices.** Access work environments from desktop, a browser, or mobile, locally or remotely.
-- **Personalize your Drops.** Create and customize visual companions for your conversations.
+- **Connect the agents you already use.** Bring Claude Code, Codex, OpenCode, Kiro, Pi, and 10+ supported providers—including ACP agents—into the same workspace.
+- **Keep project context with the conversation.** Organize work by project and thread, keep agent activity and working history together, and use branches or Git worktrees for independent tasks.
+- **Make a Drop your own.** Give a Drop its own name, purpose, personality, instructions, color, and animated appearance. Persistent Drop identities currently connect with Codex and OpenCode; broader workspace provider support varies by agent and environment.
+- **Coordinate parallel work.** Delegate scoped tasks to subagents or separate agent threads, follow progress, and bring results back into the project. Workflow features are available in Labs.
+- **Review and ship changes.** Inspect diffs and files, manage branches and worktrees, and prepare commits or pull requests.
+- **Work near your tools.** Use project files, terminal sessions, attachments, MCP servers, and skills. Browser previews, voice input, and other integrations depend on the client and setup.
+- **Stay in control.** Choose permission modes and review agent activity. Provider approvals and sandbox behavior depend on the configured agent; a Git worktree is not an operating-system sandbox.
+- **Connect across devices.** Use Dropies on desktop, web, or mobile. Remote access can use LAN, Tailscale, SSH, or a configured relay, and the host must remain available while agents work.
 
-Dropies connects to agents you install and configure. It uses the accounts and subscriptions you already have with each provider.
+Dropies connects to agent tools you install and configure. It uses your existing provider accounts and subscriptions; it does not resell model tokens or store API keys in Drop profiles. Provider capabilities, authentication options, usage details, and concurrency limits vary.
+
+## Explore Dropies
+
+- [Product website](https://dropies.app)
+- [User documentation](https://dropies.app/docs/)
+- [Source code and project](https://github.com/dropies/dropies-core)
+- [Releases and downloads](https://github.com/dropies/dropies/releases)
 
 ## Licenses
 
