@@ -2,8 +2,6 @@
   <img src="./assets/dropies-logo-text.png" width="260" alt="Dropies" />
 </p>
 
-<h1 align="center">Dropies</h1>
-
 <p align="center">Your workspace for building software with AI agents.</p>
 
 <p align="center">
