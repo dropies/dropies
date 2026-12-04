@@ -11,7 +11,7 @@
   <a href="https://github.com/dropies/dropies/releases" target="_blank" rel="noopener noreferrer">All releases</a>
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=XlKBiSxkqqI" target="_blank" rel="noopener noreferrer">Watch the Dropies promo on YouTube</a></p>
+<p align="center"><a href="https://www.youtube.com/@dropies-ai" target="_blank" rel="noopener noreferrer">YouTube channel</a></p>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=XlKBiSxkqqI" target="_blank" rel="noopener noreferrer">
